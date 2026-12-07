@@ -1,0 +1,45 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# Unity generated solution and project files
+*.unityproj
+Ludo_Client_Unity/*.csproj
+Ludo_Client_Unity/*.sln
+
+# Unity temp assets
+**/Assets/Temp/
+**/Assets/Temp.meta
+
+# .NET build artifacts
+**/bin/
+**/obj/
+
+# IDE files
+.vs/
+.idea/
+.vscode/
+*.user
+*.userprefs
+*.suo
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Un-ignore required .NET project files and props overridden by global gitignore
+!Ludo_Server/Ludo_Server.csproj
+!Ludo_Server.Tests/Ludo_Server.Tests.csproj
+!Ludo_Client_Unity/Directory.Build.props
